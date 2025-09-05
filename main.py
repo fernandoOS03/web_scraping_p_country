@@ -2,6 +2,8 @@ import re
 import time 
 from playwright.sync_api import sync_playwright
 import config
+import utils.transport
+import utils.session
 if __name__ == '__main__':
     
     with sync_playwright() as p:
